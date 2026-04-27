@@ -10,7 +10,7 @@ The pipeline is engineered to reflect best practices in medical machine learning
 
 
 
-1. Dataset Preparation — prepare_breakhis2.py
+1. Dataset Preparation - prepare_breakhis2.py
 
 Histopathology datasets often contain multiple images per patient, making naïve train/validation splits vulnerable to patient‑level data leakage. This script constructs a rigorously partitioned dataset that preserves the integrity of downstream evaluation.
 
@@ -24,7 +24,7 @@ Key Capabilities
 
 
 
-2. Model Architecture & Training — best_cancer_model.py
+2. Model Architecture & Training - best_cancer_model.py
 
 This module defines the full training pipeline, including model architecture, optimization strategy, and interpretability utilities.
 
@@ -53,7 +53,7 @@ A trained, exportable model checkpoint and reusable Grad‑CAM utilities.
 
 
 
-3. Trained Model Checkpoint — best_cancer_model.pt
+3. Trained Model Checkpoint - best_cancer_model.pt
 
 The repository includes the final trained model weights (EfficientNet‑V2‑S), stored separately for reproducibility and ease of inference.
 
@@ -69,7 +69,7 @@ A portable, ready‑to‑use model for inference and demonstration.
 
 
 
-4. Inference Backend — predict.py
+4. Inference Backend - predict.py
 
 This script implements deterministic, production‑style inference for a single histopathology image.
 
@@ -92,7 +92,7 @@ A clean, modular inference function suitable for integration into applications o
 
 
 
-5. Clinical‑Style User Interface — app3.py
+5. Clinical‑Style User Interface - app3.py
    
 A lightweight Gradio interface provides an accessible, clinician‑friendly environment for interacting with the model.
 
