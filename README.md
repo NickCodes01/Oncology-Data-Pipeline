@@ -55,7 +55,7 @@ A trained, exportable model checkpoint and reusable Grad‑CAM utilities.
 
 3. Trained Model Checkpoint - best_cancer_model.pt
 
-The repository includes the final trained model weights (EfficientNet‑V2‑S), stored separately for reproducibility and ease of inference.
+The final trained model weights (EfficientNet‑V2‑S), stored separately for reproducibility and ease of inference.
 
 Characteristics
 
